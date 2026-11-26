@@ -1,0 +1,53 @@
+[
+  {
+    "dt": 0.1,
+    "steps": 10,
+    "K": 4,
+    "D": 3,
+    "r": 1,
+    "xi": 0.1,
+    "beta": 5,
+    "levels": 2,
+    "threads": 1,
+    "panels": 32,
+    "model": "spin",
+    "ram_gib": 1,
+    "timeout": 120,
+    "name": "piffe",
+    "method": "hybrid"
+  },
+  {
+    "dt": 0.1,
+    "steps": 10,
+    "K": 4,
+    "D": 3,
+    "r": 0,
+    "xi": 0.1,
+    "beta": 5,
+    "levels": 2,
+    "threads": 1,
+    "panels": 32,
+    "model": "spin",
+    "ram_gib": 1,
+    "timeout": 120,
+    "name": "frods",
+    "method": "frods"
+  },
+  {
+    "dt": 0.1,
+    "steps": 10,
+    "K": 4,
+    "D": 3,
+    "r": 0,
+    "xi": 0.1,
+    "beta": 5,
+    "levels": 2,
+    "threads": 1,
+    "panels": 32,
+    "model": "spin",
+    "ram_gib": 1,
+    "timeout": 120,
+    "name": "quapi",
+    "method": "quapi"
+  }
+]

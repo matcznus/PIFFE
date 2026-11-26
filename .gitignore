@@ -1,0 +1,29 @@
+# Build products
+/bin/
+/dyson
+/build/
+*.o
+*.so
+*.a
+
+# Generated runs, data archives, and manuscript artifacts
+/example.csv
+/output/
+/results/
+/fresh_runs/
+/reproduced/
+/validation/
+/provenance/
+/paper/
+/manuscript/figures/
+/manuscript/section5_*.tex
+*.zip
+*.tar.gz
+*.eml
+
+# Python/editor caches
+__pycache__/
+*.py[cod]
+.venv/
+.vscode/
+.DS_Store
